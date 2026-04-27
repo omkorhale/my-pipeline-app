@@ -403,7 +403,7 @@ docker volume create jenkins_home
 
 # Start Jenkins on port 9907 (access via browser on port 8080)
 docker run -d --name jenkins -p 9907:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home -v //var/run/docker.sock:/var/run/docker.sock jenkins/jenkins:lts
-
+docker pull hello-world
 # Install Docker CLI inside Jenkins so it can run docker commands
 
 
